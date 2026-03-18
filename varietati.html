@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Varietăți - Shaorma</title>
+  <link rel="stylesheet" href="css/shaorma.css">
+  <style>
+    /* Layout cu două coloane și stil pentru casetele foto */
+    .container {
+      display: flex;
+      gap: 24px;
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 16px;
+      align-items: flex-start;
+    }
+
+    .left {
+      flex: 1 1 0;
+    }
+
+    .right {
+      width: 360px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .photo-box {
+      border: 1px solid #ddd;
+      background: #fff;
+      padding: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      text-align: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-box figcaption {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .right {
+        width: 100%;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .photo-box img {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="index.html">Acasă</a>
+    <a href="istorie.html">Istorie</a>
+    <a href="preparare.html">Preparare</a>
+    <a href="ingrediente.html">Ingrediente</a>
+    <a href="varietati.html">Varietăți</a>
+
+  </nav>
+
+  <h1>Varietăți regionale</h1>
+
+  <div class="container">
+    <main class="left">
+      <p>Shaorma are multe variații regionale care ilustrează adaptabilitatea acestui preparat la preferințele culturale
+        locale: gyros (Grecia), döner (Turcia), shawarma (Orientul Mijlociu). Fiecare regiune diferențiază subtil tipul
+        de carne, sosurile și garniturile, creând o diversitate gastronomică remarcabilă: tzatziki în Grecia, toum în
+        Liban, amba în Israel ș.a.m.d.</p>
+
+      <p>Diferențele nu se rezumă doar la sosuri — în Grecia, gyros-ul folosește tradicional carne de porc sau pui,
+        servită în pita cu cartofi prăjiți, în timp ce în Turcia, döner kebab-ul preferă mielul sau vita, servit în
+        somun. În țările arabe, shawarma este adesea preparată cu carne de miel sau pui și servită în khubz (pâine
+        arabă), cu adaos de murături și salată de varză.</p>
+
+      <p>În prezent există și variante vegetariene sau fusion care demonstrează capacitatea de inovație a acestui
+        preparat. Variantele vegetariene înlocuiesc carnea cu ciuperci, halloumi sau falafel, iar creațiile fusion
+        îmbină tehnici orientale cu ingrediente occidentale, precum shaorma mexicană cu guacamole sau versiunea asiană
+        cu sos teriyaki. Această evoluție continuă dovedește că shaorma nu este doar o mâncare, ci un fenomen cultural
+        viu, aflat în continuă transformare, care își păstrează însă esența across cultural și geografic.</p>
+
+      <br>
+      <br>
+
+      <p>În partea dreapă am adăugat imagini cu 4 astfel de exemple, despre care descoperim mai multe imediat:</p>
+
+      <p>Shaorma de Beirut reprezintă o autentică comoară libaneză, unde carnea de miel este marinată cel puțin 12 ore
+        în sumac și mentă proaspătă, ceea ce îi conferă un parfum citric și aromat distinctiv. Servită într-o lipie
+        subțire și pufoasă, ea este completată generos cu sos toum – o cremă de usturoi cu o textură seducătoare –
+        alături de castraveți murăți crocanți și roșii proaspete care echilibrează intensitatea cărnii. Această variantă
+        se remarcă prin armonia perfectă dintre bogăția cărnii și prospețimea acompaniamentelor.</p>
+
+      <p>Shaorma Istanbul păstrează esența tradiției otomane, folosind carne de vită marinată în condimente orientale și
+        așezată pe somunul turcesc proaspăt. Stratul crocant de varză roșie marinată și roșiile dulci creează un
+        contrast plăcut, în timp ce sosul de iaurt cu usturoi adaugă o notă răcoritoare și cremoasă. Fiecare îmbucătură
+        transportă consumatorul direct pe străzile animate ale Constantinopolului, într-o experiență autentică ce
+        onorează secole de istorie culinară.</p>
+
+      <p>Shaorma Atena aduce în prim-plan gustul elin prin gyros-ul de porc sau pui, marinat în rozmarin și lămâie.
+        Servită în pita elastică, ea include cartofi prăjiți răsăriți în interior – o inovație grecească distinctă – și
+        sos tzatziki cremos din iaurt, castraveți și mărar proaspăt. Ceapa roșie adaugă o aromă ușor picantă, completând
+        un echilibru gustativ care evocă atmosfera plină de viață a tavernelor ateniene.</p>
+
+      <p>Shaorma Tel Aviv ilustrează perfect fuziunea dintre tradiție și inovație, cu pui marinat în sos amba – o
+        specialitate irakiano-israeliană din mango fermentat ce oferă o aciditate complexă. Servită în lipie cu salată
+        de varză colorată și humus cremos, această variantă reflectă diversitatea culturală a Israelului, unind
+        influențe orientale și mediteraneene într-o explozie de arome și culori.</p>
+
+    </main>
+
+    <aside class="right">
+      <figure class="photo-box">
+        <img src="img/gyros.jpg" alt="Gyros grecesc">
+        <figcaption>Gyros (Grecia) — cu carne de porc, servit în pita cu cartofi prăjiți, sos tzatziki și ceapă roșie
+          proaspătă.</figcaption>
+      </figure>
+
+      <figure class="photo-box">
+        <img src="img/ShaormaBeirut.png" alt="Shaorma de Beirut">
+        <figcaption>Cu carne de miel marinată în sumac și mentă, servită în lipie subțire cu sos toum (cremă de
+          usturoi), castraveți murăți și roșii proaspete.</figcaption>
+      </figure>
+
+      <figure class="photo-box">
+        <img src="img/ShaormaInstanbul.jpg" alt="Shaorma Istanbul">
+        <figcaption>Varianta turcească autentică cu carne de vită pe somun, acoperită cu salată de varză roșie, roșii și
+          sos de iaurt cu usturoi.</figcaption>
+      </figure>
+
+      <figure class="photo-box">
+        <img src="img/ShaormaTelAviv.jpg" alt="Shaorma Tel Aviv">
+        <figcaption>Shawarma israeliană cu pui marinat în amba (sos de mango), servită în lipie cu salată de varză
+          colorată și humus.</figcaption>
+      </figure>
+    </aside>
+  </div>
+
+</body>
+
+</html>
